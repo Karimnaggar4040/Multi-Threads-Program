@@ -110,7 +110,7 @@ int main() {
     // Make the required changes inorder to be able to call the Thread fn
     /*You code*/
     pthread_t thisThread = pthread_self();
-    printf("Main thread ID: %lu\n", (unsigned long)thisThread);
+    // printf("Main thread ID: %lu\n", (unsigned long)thisThread);
 
     ThreadArgs thread_args;
     thread_args.arr = arr;
