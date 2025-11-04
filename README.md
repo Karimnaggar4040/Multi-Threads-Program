@@ -79,7 +79,7 @@ This program computes a matrix product using two methods and compares their spee
 
 ---
 
-## 📊 Performance Analysis
+## Performance Analysis
 
 **Method 2 (thread-per-row) is consistently faster** than Method 1 (thread-per-element).
 
